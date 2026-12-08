@@ -88,7 +88,7 @@ tap homebrew/cask
 cask antigravity # Agent orchestration platform
 cask caffeine # Utility that prevents the system from going to sleep
 cask clipy # Clipboard extension app
-cask cursor # Write, edit, and chat about your code with AI
+cask cursor #
 cask gcloud-cli # Set of tools to manage resources and applications hosted on Google Cloud
 cask ghostty # Terminal emulator that uses platform-native UI and GPU acceleration
 cask google-japanese-ime # Japanese input software
@@ -130,10 +130,10 @@ tap rcmdnk/rcmdnkpac
 brew rcmdnk/rcmdnkpac/chatgpt-prompt-wrapper # Python CLI implementation for ChatGPT
 
 # App Store applications
-appstore 768053424 Gapplin (2.5.1)
+appstore 768053424 Gapplin (2.6.0)
 appstore 409183694 Keynote (14.5)
 appstore 409203825 Numbers (14.5)
 appstore 409201541 Pages (14.5)
 appstore 1587335166 Pipper (1.4.1)
-appstore 6759349750 RosettaCheck (3.5)
+appstore 6759349750 RosettaCheck (3.5.1)
 appstore 1435885139 STLMaster (1.0.5)
