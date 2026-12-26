@@ -118,7 +118,6 @@ tap hashicorp/tap
 brew hashicorp/tap/packer # Packer
 
 tap lambdalisue/cclens
-brew lambdalisue/cclens/cclens # A lens onto your Claude Code usage
 
 tap rcmdnk/file
 brew rcmdnk/file/brew-file # Brewfile manager for Homebrew.
@@ -128,6 +127,9 @@ cask rcmdnk/rcmdnkcask/vem #
 
 tap rcmdnk/rcmdnkpac
 brew rcmdnk/rcmdnkpac/chatgpt-prompt-wrapper # Python CLI implementation for ChatGPT
+
+# Other Homebrew packages
+brew lambdalisue/cclens/cclens # A lens onto your Claude Code usage
 
 # App Store applications
 appstore 768053424 Gapplin (2.6.0)
